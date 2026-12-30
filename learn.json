@@ -1,0 +1,37 @@
+{
+  "language": "python3",
+  "slug": "python-fastapi-endpoints-exercises",
+  "title": {
+    "us": "FastAPI Endpoints",
+    "es": "Endpoints con FastAPI"
+  },
+  "description": {
+    "us": "8 auto-graded exercises to write your first API with FastAPI: paths, queries, input and output models, status codes, four broken endpoints and a complete CRUD.",
+    "es": "8 ejercicios autocorregidos para escribir tu primera API con FastAPI: rutas, consultas, modelos de entrada y salida, códigos de estado, cuatro endpoints rotos y un CRUD."
+  },
+  "repository": "https://github.com/4GeeksAcademy/python-fastapi-endpoints-exercises",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/python-fastapi-endpoints-exercises/main/preview.png",
+  "difficulty": "INTERMEDIATE",
+  "duration": 3,
+  "projectType": "exercise",
+  "grading": "isolated",
+  "localhostOnly": false,
+  "gitpod": true,
+  "technologies": [
+    "python",
+    "fastapi",
+    "rest-api"
+  ],
+  "bugsLink": "https://github.com/4GeeksAcademy/python-fastapi-endpoints-exercises/issues/new",
+  "delivery": {
+    "instructions": "",
+    "formats": [
+      "url"
+    ],
+    "regex": ""
+  },
+  "editor": {
+    "agent": "vscode",
+    "version": "5.0"
+  }
+}
